@@ -155,6 +155,7 @@ Workload analysis must explicitly connect real-world problem, workload behavior,
 - `outline/Master_Structural_Outline.md` — accepted provisional manuscript structure
 - `PROJECT_CONTEXT.md` — concise reusable orientation and collaboration handoff
 - `PROJECT.md` — governing collaboration and repository workflow instructions
+- `scripts/build_paper_pdf.py` and `scripts/paper.css` — reproducible complete-paper PDF build and print styling; assembles the Preface, Chapters 1–12, Appendices A–G, and consolidated References without modifying canonical Markdown
 - `chapters/preface.md` — approved Preface; canonical unless subsequently revised
 - `chapters/ch01-historical-context.md` — revised full Chapter 1 draft awaiting review; approved tables are included and five approved figures remain placeholders
 - `chapters/ch02-workload-characteristics.md` — expanded Chapter 2 workload-analysis draft awaiting review; includes workload signatures, a running example (document-assistant service), a forward glossary of accelerator families, per-workload software ceilings with measured gains, an author-computed batch-one decode bound, the executed necessity test with positive and negative verdicts (§2.14), GPU-efficiency limits, future-world-model analysis, and cross-continuum reuse
